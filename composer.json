@@ -3,7 +3,7 @@
   "description": "Everything functionally related to migration UiT events to CiviCRM.",
   "type": "civicrm-extension",
   "require": {
-    "composer/installers": "~1.0"
+    "composer/installers": "^1 || ^2"
   },
   "keywords": [
     "CiviCRM"
